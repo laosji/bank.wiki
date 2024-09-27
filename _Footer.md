@@ -1,8 +1,13 @@
 ---
 
 ### 关注我们
-- [laosji博客](https:laosji.net)
+- [老司机福利🧧，港美股新开户、银行开户奖励领取](https://fl.laosji.net)
 - [加入Telegram群](https://t.me/+p94vAr_bPIBiNzZl)
+- [老司机导航](https://dh.laosji.net)
+- [laosji博客](https:laosji.net)
+- [X主页](https://x.com/laosji188937)
+- [YouTube主页](https://www.youtube.com/@laosji/featured)
+
 > 扫一扫关注
 <img src="https://itianxia.cn/laosji-wechat.jpg" alt="laosji公众号二维码" width="150" />
 
