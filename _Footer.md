@@ -1,7 +1,7 @@
 ---
 
 ### 关注我们
-- [访问我们的网站](https:laosji.net)
+- [laosji博客](https:laosji.net)
 - [加入Telegram群](https://t.me/+p94vAr_bPIBiNzZl)
 > 扫一扫关注
 - <img src="https://itianxia.cn/laosji-wechat.jpg" alt="laosji公众号二维码" width="150" />
