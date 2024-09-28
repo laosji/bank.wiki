@@ -1,8 +1,7 @@
 # freevpnbot
 采集互联网上共享的可靠节点信息，免费分享，目前使用下来节点速度和稳定性都还非常不错，更新频率大概一周更新一次，自动更新。节点自己手动复制倒入ssr客户端即可使用。
 - [立即获取最新免费节点](https://t.me/LaosjiVPNBot)
-<img width="576" alt="image" src="https://github.com/user-attachments/assets/1addd52d-c879-40af-a14f-d1dcfe588bb1">
-
+<img width="572" alt="image" src="https://github.com/user-attachments/assets/c7015893-c56b-401f-b384-be76406c5031">
 
 # SSR客户端下载：
 
