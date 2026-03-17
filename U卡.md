@@ -1,4 +1,4 @@
-🥇 Bitget Wallet Card
+## 🥇 Bitget Wallet Card
 
 💰 奖励：
 
@@ -10,23 +10,21 @@
 
 🎁 邀请奖励：≈10 USDT/人
 
-🎯 特性：
+### 🎯 特性：
 
-0手续费体系
+1. 0手续费体系
+2. Mastercard 全球消费
+3. 钱包一体
 
-Mastercard 全球消费
-
-钱包一体
-
-🔗 注册链接
+### 🔗 注册链接
 https://newshare.bwb.global/en/referralLanding?inviteCode=jApNeR&type=card&channel=Copylink&utm_source=newInviteRebate
 
-🎟️ 邀请码
+### 🎟️ 邀请码
 jApNeR
 
-🥈 Ready Card ⭐
+## 🥈 Ready Card ⭐
 
-💰 奖励：
+### 💰 奖励：
 
 🎁 注册奖励：$15
 
@@ -40,21 +38,19 @@ jApNeR
 
 消费 ≥ $50
 
-🎯 特性：
+### 🎯 特性：
 
-自托管
+1. 无 FX / 手续费
+2. 稳定返现
+3. 自托管
 
-无 FX / 手续费
-
-稳定返现
-
-🔗 注册链接
+### 🔗 邀请链接
 https://join.ready.co/THVS-VMQT-HZVW
 
 🎟️ 邀请码
 THVS-VMQT-HZVW
 
-🥉 Krak Card
+## 🥉 Krak Card
 
 💰 奖励：
 
@@ -62,17 +58,7 @@ THVS-VMQT-HZVW
 
 🎁 返现：1%
 
-🎁 邀请奖励：持续开放
-
-🎯 特性：
-
-新手友好
-
-低门槛
-
-Kraken 生态
-
-🔗 注册链接
+### 🔗 邀请链接
 https://krak.app/zh-cn/@laosjifuli
 
 🎟️ 邀请码
