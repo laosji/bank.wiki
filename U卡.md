@@ -1,65 +1,57 @@
-## 🥇 Bitget Wallet Card
+# U卡推荐
 
-💰 奖励：
+## 1. Bitget Wallet Card
 
-🎁 首充奖励：约 10 USDT
+### 奖励
 
-🎁 首刷奖励：约 5 USDT
+- 首充奖励：约 10 USDT
+- 首刷奖励：约 5 USDT
+- 活动返现：最高 5%（阶段性）
+- 邀请奖励：约 10 USDT / 人
 
-🎁 活动返现：最高 5%（阶段性）
+### 特性
 
-🎁 邀请奖励：≈10 USDT/人
-
-### 🎯 特性：
-
-1. 0手续费体系
+1. 0 手续费体系
 2. Mastercard 全球消费
 3. 钱包一体
 
-### 🔗 注册链接
-https://newshare.bwb.global/en/referralLanding?inviteCode=jApNeR&type=card&channel=Copylink&utm_source=newInviteRebate
+### 注册信息
 
-### 🎟️ 邀请码
-jApNeR
+- 注册链接：[Bitget Wallet Card](https://newshare.bwb.global/en/referralLanding?inviteCode=jApNeR&type=card&channel=Copylink&utm_source=newInviteRebate)
+- 邀请码：`jApNeR`
 
-## 🥈 Ready Card ⭐
+## 2. Ready Card
 
-### 💰 奖励：
+### 奖励
 
-🎁 注册奖励：$15
+- 注册奖励：$15
+- 返现：最高 3%
+- 邀请奖励：$15 / 人
 
-🎁 返现：最高 3%
+### 条件
 
-🎁 邀请奖励：$15/人
+- 7 天内开通 Metal 卡
+- 消费满 $50
 
-📌 条件（必须写）：
+### 特性
 
-7天内开 Metal 卡
-
-消费 ≥ $50
-
-### 🎯 特性：
-
-1. 无 FX / 手续费
-2. 稳定返现
+1. 无外汇兑换手续费 / 无额外手续费
+2. 返现稳定
 3. 自托管
 
-### 🔗 邀请链接
-https://join.ready.co/THVS-VMQT-HZVW
+### 注册信息
 
-🎟️ 邀请码
-THVS-VMQT-HZVW
+- 邀请链接：[Ready Card](https://join.ready.co/THVS-VMQT-HZVW)
+- 邀请码：`THVS-VMQT-HZVW`
 
-## 🥉 Krak Card
+## 3. Krak Card
 
-💰 奖励：
+### 奖励
 
-🎁 注册奖励：≈$10
+- 注册奖励：约 $10
+- 返现：1%
 
-🎁 返现：1%
+### 注册信息
 
-### 🔗 邀请链接
-https://krak.app/zh-cn/@laosjifuli
-
-🎟️ 邀请码
-laosjifuli
+- 邀请链接：[Krak Card](https://krak.app/zh-cn/@laosjifuli)
+- 邀请码：`laosjifuli`
