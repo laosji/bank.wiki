@@ -1,6 +1,42 @@
 # U卡推荐
 
-> 导航：[返回首页](Home) | [通信与工具目录](通信与工具目录)
+> 导航：[返回首页](Home) | [加密与汇款目录](加密与汇款目录)
+
+## 页面索引
+
+- [传统与法币路线](#传统与法币路线)
+- [加密卡路线](#加密卡路线)
+
+## 传统与法币路线
+
+### MyFin
+
+- 奖励：约 BGN 10 / 人
+- 条件：注册时填写邀请码
+- 适用地区：保加利亚
+- 邀请码：`CH00WHP4`
+- 注册链接：[MyFin](https://ref.myfin.bg/referral/invitation-link)
+
+### Crydit Card
+
+- 奖励：申请 2 张卡送 $100 优惠券
+- 邀请码：`9F6266VY`
+- 注册链接：[Crydit Card](https://h5.company.crydit.com/register?invite_code=9F6266VY)
+
+### OneKey Card
+
+- 奖励：首充约 1% 返现
+- 适用地区：美国、欧盟、新加坡
+- 注册链接：[OneKey Card](https://shop.onekey.so?sca_ref=6048948.tE865rEQRf)
+
+### Payy
+
+- 亮点：免费美元 U 卡
+- 适用地区：美国、香港、新加坡
+- 邀请码：`8UFBN7`
+- 注册链接：[Payy](https://payy.link/invite/8UFBN7)
+
+## 加密卡路线
 
 ## 1. Bitget Wallet Card
 
@@ -57,3 +93,15 @@
 
 - 邀请链接：[Krak Card](https://krak.app/zh-cn/@laosjifuli)
 - 邀请码：`laosjifuli`
+
+## 4. Ether.fi
+
+### 奖励
+
+- 邀请好友返现：约 10%
+- 餐饮消费返现：约 15%
+
+### 注册信息
+
+- 邀请码：`6b61161d`
+- 注册链接：[Ether.fi](https://www.ether.fi/refer/6b61161d)
